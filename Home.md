@@ -1,4 +1,4 @@
-![indig-icon](https://github.com/Nurul-GC/indicativos-globais/img/favicons/favicon-192x192.png)
+![indig-icon](https://github.com/Nurul-GC/indicativos-globais/raw/main/img/favicons/favicon-192x192.png)
 
 # indicativos-globais
 
@@ -28,7 +28,7 @@ A IndiG aceita dois formatos padrao:
   "indicativos": "https://indigc.herokuapp.com/indicativos/?format=json"
 }
 ```
-![api-root-demo](https://github.com/Nurul-GC/indicativos-globais/img/demos/apiroot.png)
+![api-root-demo](https://github.com/Nurul-GC/indicativos-globais/raw/main/img/demos/apiroot.png)
 
 - Lista de Paizes e Indicativos: 
   - <https://indigc.herokuapp.com/indicativos/?format=json>
@@ -49,7 +49,7 @@ A IndiG aceita dois formatos padrao:
   ...
 ]
 ```
-![indicativos-list-demo](https://github.com/Nurul-GC/indicativos-globais/img/demos/indicativoslist.png)
+![indicativos-list-demo](https://github.com/Nurul-GC/indicativos-globais/raw/main/img/demos/indicativoslist.png)
 
 - Valor especifico: 
   - <https://indigc.herokuapp.com/indicativos/7/?format=json>
@@ -59,7 +59,7 @@ A IndiG aceita dois formatos padrao:
   "pais": "(ANGOLA, 244)"
 }
 ```
-![indicativo-especific-demo](https://github.com/Nurul-GC/indicativos-globais/img/demos/indicativoespecifico.png)
+![indicativo-especific-demo](https://github.com/Nurul-GC/indicativos-globais/raw/main/img/demos/indicativoespecifico.png)
 
 ---
 
